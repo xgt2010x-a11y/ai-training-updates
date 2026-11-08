@@ -4,13 +4,13 @@ This public repository contains signed, compiled update downloads and update-hos
 
 ## Latest update
 
-[AI Trainer 3.1.61](https://github.com/xgt2010x-a11y/ai-training-updates/releases/tag/v3.1.61) improves optional YOLO-guided recovery when native meter tracking misses short Arrow2 fills. Native tracking continues on every frame; the selected shooting method remains the only release timer. The update also includes cumulative Titan + P5G integration, CV Predictive and local feedback-log improvements.
+[AI Trainer 3.1.62](https://github.com/xgt2010x-a11y/ai-training-updates/releases/tag/v3.1.62) fixes a Titan CV Predictive timing bug that could delay a due release until another controller report or video frame arrived. It also includes current-pixel meter recovery, local feedback-log improvements and cumulative Titan + P5G integration. The selected shooting method remains the only release timer.
 
-In an existing V3 installation, open **Updates**, check for updates and download. Choose **Install and restart** when ready. Each computer keeps its own profiles, capture and controller settings, timing values, pairings, recordings and TensorRT configuration.
+In an existing compatible V3 installation, open **Updates**, check for updates and download. Choose **Install and restart** when ready. Each computer keeps its own profiles, capture and controller settings, timing values, pairings, recordings, installed models and TensorRT configuration.
 
-Version 3.1.61 is a small program-component update for compatible existing V3 installations. Its ZIP is an updater payload, not a standalone fresh installation. It preserves the runtime libraries and models already installed on the PC; it does not bundle trained models or third-party runtimes. A compatible local model is required for optional YOLO assistance. Without one, native meter tracking continues. Separately obtained models and runtimes retain their own license requirements.
+This is a program-component update for an existing installation. Its ZIP is an updater payload, not a fresh standalone installation. It contains no V3 project source, trained models, machine-specific engines or third-party runtimes. Optional YOLO assistance requires a compatible model already installed locally; without one, native meter tracking continues. Separately obtained models and runtimes retain their own license requirements. The newly trained private model is not included in this public release.
 
-Recorded-image and isolated updater tests passed. Those checks do not establish live shooting accuracy on every court.
+Offline runtime, desktop, generated-pixel and updater checks passed. Live shooting has not been tested for 3.1.62; no shooting-success percentage is claimed.
 
 ## Repository contents
 
