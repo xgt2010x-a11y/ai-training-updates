@@ -2,9 +2,19 @@
 
 This repository hosts signed updates for compatible Windows x64 installations of AI Trainer V3.
 
-## [AI Trainer 3.1.63](https://github.com/xgt2010x-a11y/ai-training-updates/releases/tag/v3.1.63)
+## [AI Trainer 3.1.65](https://github.com/xgt2010x-a11y/ai-training-updates/releases/tag/v3.1.65)
 
 Open **Updates** in V3, check for updates and download. Choose **Install and restart** when you are ready to stop video and controls. The ZIP is designed for the in-app updater and requires an existing V3 installation. Profiles, timing values, pairings, device settings, local models and recordings stay on each PC.
+
+### RF + Noble Remote Play
+
+Turn controls off. If Titan direct is connected, open **Control** and choose **Disconnect Titan direct**. Connect the controller to the PC and choose **Read controller**. Under **Timing**, select **RF + Noble Remote Play** and apply the changes. Start live 1920 × 1080 video with the vertical Arrow2 meter. In the **PS5** tab, choose **Connect PS5**, release the buttons, center the sticks and select **Arm Remote Play**.
+
+This method uses the PC clock and has separate Regular and L2 offsets. Its latency depends on the PC and network. The original Titan method stays available. The update also repairs an older Remote Play helper and improves tracking during a small sideways meter movement.
+
+### Optional TensorRT setup for RF-DETR Large
+
+Stop video and controls, select RF-DETR Large or RF + Noble Remote Play in **Timing**, then click **Download and install TensorRT**. Allow 7 GiB of free space. The download is about 2.1 GiB from NVIDIA and PyPI. Setup needs a compatible NVIDIA GPU, a current driver and the bundled V3 Python 3.13 runtime. V3 builds and tests both engines on this PC. Start video after setup to check the active engine. Existing verified TensorRT setups take priority. DirectML remains available on compatible GPUs.
 
 ### RF-DETR Large
 
